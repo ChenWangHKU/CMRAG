@@ -49,7 +49,7 @@ if __name__ == "__main__":
         pdf_path = os.path.join(root, pdf_path)
         if not pdf_path.endswith('.pdf'):
             continue
-        images = PDF2IMG(pdf_path, dpi=400)
+        images = PDF2IMG(pdf_path, dpi=args.dpi)
         
         # Save all images into a folder
         folder_name = Path(pdf_path).stem
